@@ -3,7 +3,7 @@
   if (!host) return;
 
   const stories = [
-    {"href":"the-weight-of-number-nine.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Olivier%20Giroud%202013.jpg?width=960","label":"Ngoài Ánh Đèn · Olivier Giroud","title":"The Weight of Number Nine.","alt":"Olivier Giroud, tháng 10 năm 2013.","position":"50% 22%"},
+    {"href":"hey-giroud.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Olivier%20Giroud%202013.jpg?width=960","label":"Ngoài Ánh Đèn · Olivier Giroud","title":"Hey, Giroud.","alt":"Olivier Giroud, tháng 10 năm 2013.","position":"50% 22%"},
     {"href":"der-papierene.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Sindelar-aut.jpg","label":"Bất Tử · Matthias Sindelar","title":"Der Papierene","alt":"Ảnh tư liệu Matthias Sindelar.","position":"50% 22%"},
     {"href":"a-country-that-no-longer-exists.html","image":"a-country-that-no-longer-exists-card.svg","label":"History · Yugoslavia · 1987-1998","title":"A Country That No Longer Exists.","alt":"Bìa hồ sơ History về bóng đá Nam Tư 1987–1998.","position":"center"},
     {"href":"the-boy-who-never-left.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Statue%20of%20Ken%20Friar%20as%20a%20boy%202024-04-26%20(cropped).jpg?width=1200","label":"Tượng Đài · Ken Friar","title":"The Boy Who Never Left.","alt":"Tượng Ken Friar lúc còn nhỏ bên ngoài Emirates, chụp năm 2024.","position":"50% 34%"},
