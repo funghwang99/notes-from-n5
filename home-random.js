@@ -3,6 +3,7 @@
   if (!host) return;
 
   const stories = [
+    {"href":"the-non-flying-dutchman.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dennis%20Bergkamp%20statue.jpg?width=1600","label":"Tượng Đài · Dennis Bergkamp","title":"The Non-Flying Dutchman.","alt":"Bức tượng Dennis Bergkamp bên ngoài Emirates, ngày 4.5.2014.","position":"center"},
     {"href":"the-years-they-took-from-him.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Aaron%20Ramsey%20v%20Cardiff%202013%20(cropped).jpg?width=960","label":"Tuổi Trẻ · Aaron Ramsey","title":"The Years They Took From Him.","alt":"Aaron Ramsey trong trận gặp Cardiff City, ngày 30.11.2013.","position":"50% 22%"},
     {"href":"hey-giroud.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Olivier%20Giroud%202013.jpg?width=960","label":"Ngoài Ánh Đèn · Olivier Giroud","title":"Hey, Giroud.","alt":"Olivier Giroud, tháng 10 năm 2013.","position":"50% 22%"},
     {"href":"der-papierene.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Sindelar-aut.jpg","label":"Bất Tử · Matthias Sindelar","title":"Der Papierene","alt":"Ảnh tư liệu Matthias Sindelar.","position":"50% 22%"},
