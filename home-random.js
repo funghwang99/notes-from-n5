@@ -3,6 +3,7 @@
   if (!host) return;
 
   const stories = [
+    {"href":"jacobo-ramon-scouting-report.html","image":"images/jacobo-ramon/portrait.jpg","label":"Scouting Report · Jacobo Ramón","title":"Jacobo Ramón","alt":"Jacobo Ramón trong màu áo Como 1907.","position":"50% 30%"},
     {"href":"its-only-ray-parlour.html","image":"images/parlour/cover.jpg","label":"Ngoài Ánh Đèn · Ray Parlour","title":"It's Only Ray Parlour.","alt":"Ray Parlour đeo băng đội trưởng trong màu áo Arsenal.","position":"50% 25%"},
     {"href":"the-man-beneath-the-clock.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Herbert%20Chapman%20statue.jpg?width=1200","label":"Tượng Đài · Herbert Chapman (1878–1934)","title":"The Man Beneath the Clock.","alt":"Tượng Herbert Chapman tại Emirates, ngày 22.12.2011.","position":"50% 40%"},
     {"href":"the-non-flying-dutchman.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dennis%20Bergkamp%20statue.jpg?width=1600","label":"Tượng Đài · Dennis Bergkamp","title":"The Non-Flying Dutchman.","alt":"Bức tượng Dennis Bergkamp bên ngoài Emirates, ngày 4.5.2014.","position":"center"},
