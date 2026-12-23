@@ -3,7 +3,7 @@
   if (!host) return;
 
   const stories = [
-    {"href":"its-only-ray-parlour.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Ray%20Parlour%202012.jpg?width=960","label":"Ngoài Ánh Đèn · Ray Parlour","title":"It's Only Ray Parlour.","alt":"Ray Parlour, tháng 8 năm 2012.","position":"50% 25%"},
+    {"href":"its-only-ray-parlour.html","image":"https://www.arsenal.com/sites/default/files/shorthand/stories/Bz7uSzghXq/2023-09-12T11%3A17%3A56.116Z/assets/ebxju53e1x/gettyimages-51105032_enhanced-2336x3504.jpg","label":"Ngoài Ánh Đèn · Ray Parlour","title":"It's Only Ray Parlour.","alt":"Ray Parlour đeo băng đội trưởng trong màu áo Arsenal.","position":"50% 25%"},
     {"href":"the-man-beneath-the-clock.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Herbert%20Chapman%20statue.jpg?width=1200","label":"Tượng Đài · Herbert Chapman (1878–1934)","title":"The Man Beneath the Clock.","alt":"Tượng Herbert Chapman tại Emirates, ngày 22.12.2011.","position":"50% 40%"},
     {"href":"the-non-flying-dutchman.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dennis%20Bergkamp%20statue.jpg?width=1600","label":"Tượng Đài · Dennis Bergkamp","title":"The Non-Flying Dutchman.","alt":"Bức tượng Dennis Bergkamp bên ngoài Emirates, ngày 4.5.2014.","position":"center"},
     {"href":"the-years-they-took-from-him.html","image":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Aaron%20Ramsey%20v%20Cardiff%202013%20(cropped).jpg?width=960","label":"Tuổi Trẻ · Aaron Ramsey","title":"The Years They Took From Him.","alt":"Aaron Ramsey trong trận gặp Cardiff City, ngày 30.11.2013.","position":"50% 22%"},
